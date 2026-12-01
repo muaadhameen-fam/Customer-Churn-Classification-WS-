@@ -1,0 +1,4 @@
+age,tenure_months,monthly_charges,contract_type,predicted_churn,churn_probability
+24,3,125,Monthly,Yes,0.8
+46,48,65,Two Year,No,0.12
+35,18,95,Yearly,No,0.08

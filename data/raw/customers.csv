@@ -1,0 +1,1001 @@
+age,tenure_months,monthly_charges,contract_type,churn
+23,59,135,Yearly,Yes
+62,54,28,Two Year,No
+55,41,72,Monthly,No
+43,64,80,Monthly,No
+42,10,124,Yearly,Yes
+66,67,36,Monthly,Yes
+22,62,76,Yearly,No
+57,37,39,Monthly,No
+29,53,123,Monthly,Yes
+23,38,102,Yearly,No
+48,20,85,Monthly,No
+73,58,71,Monthly,Yes
+59,18,40,Yearly,No
+61,23,140,Yearly,Yes
+58,38,104,Two Year,No
+62,61,61,Monthly,No
+47,28,74,Monthly,Yes
+25,36,115,Two Year,No
+65,3,114,Monthly,Yes
+43,9,80,Monthly,Yes
+46,5,59,Monthly,Yes
+39,6,106,Monthly,Yes
+28,63,106,Two Year,No
+70,61,98,Yearly,No
+62,60,29,Yearly,No
+54,5,81,Monthly,Yes
+40,6,100,Monthly,No
+64,21,144,Monthly,No
+49,41,88,Monthly,No
+43,25,64,Monthly,No
+43,36,92,Monthly,No
+30,13,43,Monthly,No
+23,53,31,Yearly,No
+49,23,108,Yearly,Yes
+68,5,149,Monthly,No
+21,54,130,Monthly,No
+66,66,96,Yearly,No
+65,2,25,Yearly,No
+33,32,149,Yearly,Yes
+54,60,78,Monthly,No
+27,51,57,Yearly,No
+61,62,136,Monthly,Yes
+57,30,117,Monthly,Yes
+38,27,118,Monthly,Yes
+21,52,56,Monthly,No
+73,12,149,Monthly,Yes
+43,18,79,Monthly,No
+68,44,89,Yearly,No
+56,49,118,Monthly,Yes
+62,9,106,Monthly,Yes
+61,37,42,Monthly,No
+29,27,59,Monthly,No
+38,37,67,Monthly,No
+44,70,144,Monthly,No
+46,6,113,Monthly,Yes
+20,72,67,Yearly,No
+49,33,116,Two Year,Yes
+26,56,116,Monthly,Yes
+60,31,71,Yearly,No
+56,23,72,Two Year,Yes
+70,56,137,Two Year,No
+60,50,93,Yearly,No
+38,11,39,Two Year,No
+73,51,114,Two Year,No
+41,55,97,Yearly,No
+36,28,86,Monthly,Yes
+69,67,114,Monthly,Yes
+39,47,138,Monthly,Yes
+22,25,63,Monthly,No
+44,1,74,Monthly,No
+63,49,44,Monthly,Yes
+28,16,104,Yearly,No
+44,55,72,Yearly,No
+25,38,64,Yearly,No
+57,34,111,Monthly,Yes
+45,12,73,Monthly,No
+36,52,80,Yearly,No
+30,12,77,Yearly,No
+50,31,53,Two Year,No
+56,61,36,Two Year,No
+71,67,128,Two Year,Yes
+42,72,32,Monthly,No
+27,69,62,Monthly,Yes
+65,41,107,Monthly,Yes
+53,15,37,Yearly,Yes
+57,61,105,Two Year,No
+23,58,116,Monthly,Yes
+35,72,106,Yearly,Yes
+61,47,59,Monthly,No
+65,11,22,Monthly,Yes
+42,37,136,Monthly,No
+63,33,62,Monthly,No
+65,61,125,Two Year,No
+40,29,45,Monthly,Yes
+69,24,41,Yearly,No
+34,6,121,Yearly,No
+31,61,143,Monthly,Yes
+56,55,132,Monthly,Yes
+54,3,118,Yearly,No
+25,32,52,Monthly,No
+65,35,139,Two Year,No
+29,34,107,Monthly,No
+63,67,42,Yearly,No
+18,11,36,Yearly,No
+63,23,134,Monthly,Yes
+62,14,56,Monthly,Yes
+62,18,120,Two Year,No
+55,66,38,Monthly,Yes
+44,68,56,Monthly,No
+58,4,57,Monthly,Yes
+33,46,56,Monthly,No
+62,17,108,Yearly,No
+49,14,139,Yearly,No
+44,22,139,Monthly,No
+46,14,117,Yearly,No
+50,36,46,Monthly,No
+20,72,145,Monthly,Yes
+25,43,91,Yearly,No
+31,53,91,Two Year,No
+24,36,111,Monthly,No
+43,2,120,Monthly,No
+56,7,144,Monthly,No
+55,20,96,Yearly,No
+44,18,99,Monthly,No
+66,61,117,Monthly,No
+50,61,53,Yearly,No
+22,62,60,Monthly,No
+61,46,101,Monthly,Yes
+50,41,28,Monthly,Yes
+54,47,61,Monthly,Yes
+50,30,114,Monthly,Yes
+49,49,147,Two Year,No
+23,58,88,Yearly,No
+49,55,72,Yearly,No
+63,45,77,Two Year,No
+35,5,109,Monthly,Yes
+52,53,91,Monthly,No
+19,27,23,Two Year,No
+37,54,90,Monthly,No
+42,39,72,Yearly,No
+74,64,111,Yearly,No
+30,25,134,Monthly,No
+33,68,146,Monthly,No
+41,61,99,Monthly,No
+74,24,67,Monthly,Yes
+66,35,78,Monthly,No
+19,39,43,Monthly,No
+31,56,142,Yearly,No
+64,50,130,Two Year,No
+21,62,131,Yearly,No
+66,27,62,Monthly,No
+34,37,62,Monthly,Yes
+70,32,132,Monthly,No
+34,66,91,Monthly,No
+42,22,112,Two Year,No
+55,43,84,Monthly,No
+25,9,78,Monthly,Yes
+49,62,102,Yearly,No
+46,28,126,Monthly,Yes
+62,25,63,Monthly,Yes
+74,42,125,Monthly,No
+55,36,51,Yearly,No
+41,62,72,Yearly,No
+41,39,139,Monthly,Yes
+41,38,145,Two Year,No
+64,8,141,Two Year,No
+36,2,61,Yearly,No
+27,29,130,Monthly,Yes
+37,72,142,Monthly,No
+19,67,148,Two Year,No
+24,46,22,Monthly,No
+23,46,117,Yearly,No
+61,29,150,Yearly,No
+59,13,120,Monthly,Yes
+57,1,50,Yearly,No
+44,25,119,Two Year,No
+58,23,33,Yearly,No
+27,14,82,Monthly,No
+69,19,102,Two Year,No
+46,2,79,Monthly,Yes
+71,44,111,Yearly,No
+26,67,51,Yearly,No
+46,50,99,Yearly,No
+57,33,104,Monthly,No
+46,31,103,Monthly,Yes
+43,23,57,Monthly,No
+27,11,60,Monthly,Yes
+39,44,53,Monthly,No
+31,41,80,Yearly,No
+35,1,96,Monthly,Yes
+56,30,67,Yearly,No
+53,21,73,Two Year,No
+52,13,57,Monthly,No
+38,51,48,Yearly,No
+72,38,106,Yearly,No
+22,46,126,Monthly,Yes
+37,52,58,Monthly,No
+24,71,132,Yearly,Yes
+37,58,94,Two Year,No
+72,45,41,Yearly,No
+38,64,67,Two Year,No
+69,35,20,Two Year,No
+46,71,25,Monthly,Yes
+57,55,64,Yearly,No
+44,47,79,Monthly,No
+33,66,124,Two Year,No
+61,38,37,Monthly,No
+73,52,129,Monthly,Yes
+33,21,50,Two Year,No
+62,70,38,Monthly,No
+32,45,111,Yearly,No
+58,57,121,Monthly,Yes
+62,34,99,Two Year,No
+43,63,35,Two Year,No
+60,6,35,Monthly,No
+33,9,71,Yearly,Yes
+22,37,79,Monthly,No
+23,53,150,Yearly,No
+43,59,57,Yearly,Yes
+69,32,45,Yearly,No
+25,47,143,Monthly,Yes
+43,40,40,Monthly,No
+58,70,23,Yearly,No
+29,48,75,Yearly,No
+59,31,72,Monthly,Yes
+35,70,101,Monthly,No
+64,8,134,Monthly,No
+51,71,142,Two Year,Yes
+49,12,57,Monthly,Yes
+28,21,148,Monthly,No
+44,60,102,Two Year,Yes
+66,53,29,Monthly,Yes
+19,70,142,Yearly,No
+61,54,38,Monthly,Yes
+46,46,97,Two Year,No
+59,25,123,Yearly,No
+55,1,52,Two Year,Yes
+42,9,55,Monthly,Yes
+35,22,82,Monthly,No
+53,3,135,Yearly,No
+25,37,49,Monthly,Yes
+51,56,106,Monthly,No
+23,70,79,Monthly,Yes
+55,36,34,Two Year,No
+53,64,113,Yearly,No
+22,71,129,Yearly,No
+61,62,95,Yearly,No
+41,34,43,Monthly,Yes
+62,24,40,Monthly,No
+20,71,75,Monthly,Yes
+28,18,86,Yearly,No
+46,30,92,Monthly,No
+28,6,51,Two Year,No
+36,58,85,Yearly,Yes
+55,47,58,Monthly,No
+26,7,109,Yearly,No
+56,16,124,Monthly,No
+23,40,105,Two Year,No
+27,39,20,Two Year,No
+51,58,149,Two Year,No
+63,20,23,Monthly,No
+27,67,150,Monthly,No
+35,33,24,Monthly,Yes
+70,60,87,Monthly,Yes
+74,18,33,Monthly,Yes
+51,3,32,Monthly,No
+43,4,109,Two Year,No
+37,27,115,Monthly,No
+52,69,35,Monthly,No
+51,4,147,Yearly,No
+34,27,61,Yearly,No
+19,8,61,Yearly,No
+26,68,58,Yearly,No
+72,49,80,Two Year,Yes
+41,55,43,Yearly,No
+45,52,75,Monthly,Yes
+44,48,47,Yearly,No
+62,56,26,Monthly,No
+21,1,68,Monthly,Yes
+22,63,108,Monthly,Yes
+33,54,119,Monthly,Yes
+45,54,66,Yearly,No
+56,29,62,Monthly,No
+45,58,123,Monthly,Yes
+43,28,109,Monthly,Yes
+71,4,129,Yearly,No
+27,66,138,Monthly,No
+50,17,127,Yearly,No
+48,8,142,Two Year,No
+44,45,74,Monthly,Yes
+64,17,71,Yearly,No
+33,62,62,Monthly,Yes
+72,32,50,Monthly,No
+36,1,118,Yearly,No
+49,69,113,Two Year,No
+47,38,124,Monthly,No
+66,19,41,Yearly,No
+43,49,84,Monthly,Yes
+34,39,49,Yearly,No
+19,3,136,Yearly,No
+38,55,55,Yearly,No
+65,29,38,Yearly,No
+18,51,94,Monthly,Yes
+69,65,135,Yearly,No
+48,44,139,Yearly,Yes
+25,49,32,Yearly,No
+35,19,62,Monthly,Yes
+49,18,40,Monthly,No
+35,30,60,Monthly,Yes
+24,62,89,Monthly,Yes
+55,38,56,Monthly,Yes
+56,26,28,Monthly,No
+24,57,86,Yearly,No
+34,62,26,Monthly,Yes
+31,65,49,Yearly,Yes
+55,22,20,Monthly,No
+59,52,31,Yearly,No
+59,43,77,Monthly,No
+71,33,131,Monthly,Yes
+61,29,121,Yearly,No
+36,9,32,Two Year,Yes
+24,20,24,Monthly,No
+53,40,64,Monthly,Yes
+70,64,105,Yearly,No
+73,63,117,Yearly,No
+31,14,127,Monthly,No
+31,49,64,Monthly,No
+20,7,42,Monthly,Yes
+26,49,23,Two Year,No
+49,25,39,Monthly,No
+49,33,28,Monthly,Yes
+39,52,132,Two Year,No
+35,31,55,Monthly,No
+65,59,127,Monthly,No
+44,39,92,Monthly,No
+64,72,90,Monthly,No
+72,46,79,Monthly,No
+36,22,127,Monthly,Yes
+29,56,25,Yearly,No
+72,30,32,Yearly,Yes
+54,39,75,Monthly,No
+34,10,71,Yearly,No
+53,9,91,Monthly,Yes
+47,42,116,Two Year,No
+69,14,96,Monthly,Yes
+32,72,53,Yearly,No
+74,62,62,Monthly,Yes
+71,51,118,Yearly,Yes
+28,53,46,Monthly,No
+27,43,86,Yearly,No
+48,5,90,Monthly,Yes
+20,29,118,Two Year,No
+35,36,113,Monthly,No
+42,66,80,Yearly,No
+73,16,60,Yearly,No
+74,36,68,Two Year,No
+26,25,73,Monthly,No
+68,10,48,Monthly,Yes
+23,8,101,Monthly,Yes
+60,27,47,Monthly,No
+66,6,104,Yearly,No
+68,5,118,Two Year,No
+30,26,146,Two Year,No
+68,15,35,Monthly,Yes
+24,40,119,Yearly,No
+47,2,31,Two Year,Yes
+44,22,64,Two Year,No
+36,33,43,Monthly,No
+19,70,41,Monthly,No
+62,46,42,Yearly,Yes
+37,64,25,Monthly,No
+55,25,127,Monthly,Yes
+41,33,28,Two Year,Yes
+39,31,72,Two Year,No
+68,64,111,Two Year,Yes
+23,70,149,Yearly,No
+59,70,131,Monthly,Yes
+60,55,37,Monthly,Yes
+39,37,149,Monthly,Yes
+32,39,105,Yearly,Yes
+18,71,43,Monthly,Yes
+71,21,78,Yearly,Yes
+72,25,140,Monthly,Yes
+31,65,71,Yearly,No
+19,28,44,Monthly,No
+24,17,134,Monthly,Yes
+21,41,144,Monthly,Yes
+65,24,147,Monthly,No
+68,65,145,Two Year,Yes
+26,66,134,Monthly,Yes
+60,23,79,Monthly,Yes
+28,39,45,Yearly,No
+38,71,100,Yearly,No
+52,54,48,Monthly,No
+59,16,81,Monthly,No
+67,43,105,Monthly,Yes
+20,45,144,Yearly,No
+29,48,57,Monthly,Yes
+33,2,53,Monthly,Yes
+35,22,116,Monthly,Yes
+74,62,20,Yearly,No
+62,18,94,Monthly,No
+36,22,117,Yearly,Yes
+73,24,92,Monthly,No
+46,13,70,Yearly,No
+46,12,128,Monthly,No
+42,25,68,Monthly,No
+26,63,113,Monthly,Yes
+71,1,80,Yearly,No
+18,21,23,Two Year,No
+27,5,89,Monthly,No
+31,41,26,Monthly,Yes
+33,19,141,Two Year,No
+25,58,98,Monthly,No
+19,43,68,Monthly,No
+56,57,83,Monthly,Yes
+73,46,101,Yearly,No
+24,32,54,Yearly,No
+34,62,57,Yearly,Yes
+46,35,74,Two Year,No
+70,69,53,Monthly,No
+57,72,119,Monthly,Yes
+61,43,33,Monthly,Yes
+51,49,128,Monthly,No
+41,19,65,Monthly,Yes
+29,59,93,Monthly,No
+67,49,40,Monthly,No
+63,65,70,Yearly,No
+19,20,118,Monthly,Yes
+58,57,55,Monthly,No
+22,34,37,Yearly,No
+60,14,88,Yearly,No
+65,13,41,Yearly,No
+25,41,61,Yearly,No
+42,24,79,Yearly,No
+25,8,93,Monthly,Yes
+50,31,103,Monthly,Yes
+70,48,108,Yearly,Yes
+22,23,130,Monthly,Yes
+40,69,28,Monthly,Yes
+73,57,67,Monthly,No
+35,37,20,Monthly,Yes
+25,68,21,Monthly,No
+45,32,47,Monthly,Yes
+46,11,98,Yearly,Yes
+55,3,137,Two Year,No
+35,68,121,Monthly,Yes
+72,70,104,Two Year,No
+47,54,121,Monthly,No
+34,8,42,Two Year,No
+72,22,130,Two Year,Yes
+70,3,136,Monthly,No
+46,4,32,Yearly,Yes
+19,18,81,Two Year,No
+52,42,128,Two Year,No
+49,5,82,Two Year,No
+26,71,130,Yearly,Yes
+54,33,142,Monthly,Yes
+65,19,82,Yearly,No
+24,38,27,Yearly,No
+59,57,64,Yearly,No
+25,23,48,Monthly,No
+60,4,82,Yearly,Yes
+41,4,96,Monthly,Yes
+18,62,80,Yearly,No
+73,9,45,Monthly,Yes
+27,46,59,Yearly,No
+51,28,109,Yearly,No
+28,56,23,Monthly,No
+71,5,48,Monthly,Yes
+60,65,136,Monthly,Yes
+63,51,32,Two Year,No
+42,33,74,Yearly,No
+44,15,47,Monthly,No
+54,71,33,Monthly,No
+62,22,75,Monthly,No
+66,36,88,Monthly,No
+19,29,43,Two Year,No
+55,17,30,Yearly,No
+24,30,37,Monthly,No
+34,11,105,Two Year,No
+65,1,132,Monthly,Yes
+32,21,43,Two Year,Yes
+63,9,61,Monthly,Yes
+44,30,65,Yearly,Yes
+31,63,67,Two Year,No
+37,12,52,Monthly,Yes
+48,1,27,Yearly,No
+61,8,88,Two Year,Yes
+52,37,66,Monthly,No
+71,20,64,Monthly,No
+67,36,54,Yearly,No
+60,3,141,Monthly,Yes
+52,24,99,Monthly,No
+34,30,74,Monthly,No
+41,32,46,Yearly,No
+24,40,124,Monthly,No
+39,57,136,Monthly,Yes
+70,34,24,Yearly,No
+42,61,141,Monthly,Yes
+24,39,111,Yearly,No
+55,19,33,Monthly,No
+72,17,118,Two Year,No
+67,24,34,Yearly,No
+33,44,26,Monthly,Yes
+43,18,35,Two Year,No
+48,66,80,Monthly,No
+32,35,101,Monthly,Yes
+33,63,73,Monthly,Yes
+31,50,35,Yearly,No
+74,25,46,Monthly,Yes
+60,17,131,Monthly,No
+65,54,146,Monthly,No
+64,24,118,Monthly,No
+72,18,33,Monthly,Yes
+24,67,127,Monthly,No
+68,35,110,Monthly,No
+21,4,88,Monthly,Yes
+45,36,38,Yearly,No
+51,34,150,Monthly,Yes
+38,63,77,Yearly,No
+26,52,25,Monthly,No
+28,14,47,Monthly,No
+65,11,72,Monthly,Yes
+36,44,28,Monthly,Yes
+35,4,62,Monthly,Yes
+70,23,81,Yearly,No
+26,10,144,Monthly,No
+70,2,31,Monthly,Yes
+70,67,95,Yearly,No
+52,7,139,Monthly,No
+27,1,125,Monthly,Yes
+26,68,141,Monthly,Yes
+34,14,42,Monthly,Yes
+50,59,124,Monthly,No
+26,3,148,Yearly,No
+43,12,62,Two Year,No
+24,8,85,Monthly,Yes
+48,51,89,Yearly,No
+19,45,84,Yearly,No
+58,35,57,Monthly,Yes
+21,18,147,Yearly,No
+29,7,145,Yearly,No
+27,41,69,Two Year,No
+65,17,125,Two Year,No
+21,43,72,Monthly,No
+42,50,124,Monthly,Yes
+51,62,96,Monthly,No
+47,36,81,Monthly,No
+56,1,36,Monthly,Yes
+63,21,105,Two Year,No
+40,62,62,Monthly,Yes
+65,39,48,Monthly,No
+36,45,45,Yearly,No
+74,33,148,Monthly,No
+46,12,33,Monthly,No
+59,65,124,Two Year,No
+67,56,133,Monthly,Yes
+63,72,24,Monthly,Yes
+66,62,97,Monthly,Yes
+48,21,95,Two Year,No
+20,19,66,Monthly,Yes
+46,18,107,Monthly,Yes
+28,67,73,Monthly,No
+68,41,77,Monthly,Yes
+31,33,76,Two Year,No
+30,70,124,Monthly,Yes
+32,44,102,Two Year,Yes
+54,66,69,Monthly,No
+50,71,141,Monthly,Yes
+72,6,125,Two Year,Yes
+41,27,142,Monthly,No
+34,53,115,Monthly,No
+20,59,71,Two Year,No
+18,11,121,Monthly,No
+39,23,63,Monthly,No
+70,40,55,Two Year,No
+47,58,79,Monthly,No
+68,9,146,Monthly,Yes
+23,44,94,Monthly,Yes
+23,22,70,Monthly,Yes
+65,16,80,Monthly,Yes
+24,38,58,Yearly,No
+20,30,106,Monthly,No
+41,46,65,Yearly,No
+70,23,92,Monthly,Yes
+57,60,68,Monthly,Yes
+23,6,62,Monthly,Yes
+65,63,147,Yearly,No
+66,3,65,Monthly,No
+63,53,29,Monthly,No
+69,25,69,Two Year,No
+31,28,89,Yearly,No
+73,2,32,Monthly,No
+36,51,60,Two Year,No
+63,12,41,Monthly,Yes
+51,48,85,Monthly,Yes
+62,53,114,Monthly,Yes
+53,61,146,Monthly,Yes
+54,51,70,Monthly,Yes
+53,22,133,Yearly,No
+62,54,48,Monthly,Yes
+60,60,122,Yearly,No
+25,23,93,Two Year,No
+65,9,119,Yearly,No
+48,65,118,Yearly,No
+36,11,89,Yearly,No
+47,43,53,Two Year,No
+73,18,88,Monthly,Yes
+66,10,128,Monthly,No
+65,56,147,Monthly,Yes
+44,11,141,Monthly,Yes
+62,49,43,Monthly,No
+39,50,98,Yearly,No
+57,5,33,Monthly,Yes
+54,13,107,Two Year,No
+32,58,149,Monthly,Yes
+33,37,26,Monthly,No
+21,9,106,Monthly,Yes
+25,72,143,Monthly,Yes
+42,20,130,Monthly,Yes
+45,1,71,Monthly,Yes
+27,67,33,Monthly,Yes
+41,2,141,Monthly,Yes
+52,40,140,Monthly,Yes
+31,72,95,Monthly,Yes
+37,42,148,Monthly,Yes
+38,43,20,Monthly,Yes
+46,28,100,Monthly,No
+38,10,25,Monthly,No
+60,42,142,Monthly,Yes
+36,65,109,Yearly,No
+42,7,139,Two Year,Yes
+39,64,93,Two Year,Yes
+28,30,30,Monthly,No
+57,39,23,Monthly,No
+31,12,63,Monthly,No
+34,45,117,Yearly,Yes
+63,14,39,Yearly,No
+72,20,131,Yearly,No
+56,52,51,Two Year,No
+70,4,85,Monthly,Yes
+66,33,46,Yearly,No
+45,43,81,Yearly,Yes
+61,10,79,Monthly,No
+36,22,20,Two Year,No
+44,25,94,Monthly,No
+48,48,123,Two Year,No
+72,71,142,Yearly,No
+66,61,63,Monthly,Yes
+45,14,135,Yearly,Yes
+55,2,135,Monthly,Yes
+29,4,149,Yearly,Yes
+63,43,68,Yearly,No
+49,12,131,Yearly,Yes
+48,17,94,Two Year,No
+61,62,27,Monthly,Yes
+54,63,55,Monthly,Yes
+22,61,108,Monthly,No
+34,19,41,Monthly,Yes
+28,45,76,Monthly,No
+59,44,121,Monthly,No
+20,14,39,Monthly,Yes
+29,40,85,Monthly,No
+52,38,48,Two Year,No
+57,29,90,Monthly,No
+46,55,51,Two Year,Yes
+67,49,146,Monthly,Yes
+70,39,30,Monthly,Yes
+25,53,146,Monthly,No
+72,55,123,Monthly,No
+53,41,132,Monthly,No
+54,20,131,Monthly,No
+23,55,44,Monthly,No
+53,52,141,Monthly,No
+59,71,97,Yearly,Yes
+51,11,146,Monthly,No
+22,31,135,Yearly,No
+47,67,95,Monthly,Yes
+71,38,69,Two Year,No
+59,68,35,Yearly,No
+25,1,33,Two Year,Yes
+72,3,71,Yearly,No
+72,58,126,Monthly,Yes
+27,26,86,Monthly,Yes
+63,38,83,Monthly,Yes
+41,31,52,Yearly,No
+51,30,93,Yearly,No
+43,68,103,Monthly,Yes
+62,7,148,Two Year,Yes
+74,56,115,Monthly,Yes
+63,65,99,Yearly,Yes
+71,48,139,Yearly,No
+71,29,75,Monthly,No
+23,12,142,Yearly,No
+32,50,68,Yearly,No
+59,34,36,Monthly,No
+51,11,74,Monthly,Yes
+20,26,36,Monthly,Yes
+23,70,35,Yearly,No
+47,20,135,Monthly,No
+53,13,124,Two Year,No
+27,50,48,Two Year,No
+27,15,129,Monthly,No
+25,67,29,Monthly,No
+50,62,57,Yearly,No
+18,71,112,Yearly,Yes
+50,66,59,Monthly,Yes
+45,18,115,Monthly,Yes
+44,16,134,Monthly,Yes
+56,25,28,Two Year,No
+47,34,23,Monthly,No
+59,64,143,Two Year,No
+61,53,88,Monthly,No
+70,47,86,Two Year,No
+63,64,80,Monthly,No
+47,47,76,Monthly,Yes
+46,28,110,Two Year,Yes
+31,30,95,Two Year,No
+52,38,41,Monthly,Yes
+25,7,102,Monthly,Yes
+71,54,107,Monthly,No
+66,47,34,Monthly,No
+24,53,69,Monthly,No
+62,39,123,Two Year,Yes
+24,57,101,Monthly,No
+59,69,37,Yearly,No
+22,42,25,Monthly,Yes
+45,32,96,Monthly,No
+55,8,80,Yearly,No
+59,57,145,Monthly,Yes
+41,66,88,Yearly,No
+70,51,142,Monthly,Yes
+62,63,48,Two Year,Yes
+29,63,78,Yearly,No
+56,58,38,Two Year,No
+59,37,95,Monthly,No
+37,8,44,Monthly,Yes
+60,1,84,Monthly,Yes
+69,15,65,Monthly,Yes
+64,32,44,Monthly,No
+61,54,32,Monthly,No
+54,33,87,Monthly,No
+33,2,144,Monthly,Yes
+63,16,46,Monthly,Yes
+38,71,73,Monthly,No
+48,72,49,Monthly,Yes
+35,28,125,Yearly,No
+35,58,74,Monthly,No
+26,52,147,Monthly,Yes
+72,68,52,Monthly,No
+26,64,30,Yearly,No
+22,46,96,Monthly,Yes
+71,29,105,Yearly,No
+49,46,149,Two Year,Yes
+42,23,134,Monthly,No
+60,26,135,Two Year,Yes
+39,44,103,Yearly,No
+25,42,67,Monthly,No
+59,42,76,Monthly,Yes
+28,28,37,Yearly,Yes
+49,30,76,Two Year,No
+72,1,67,Monthly,Yes
+71,44,24,Monthly,No
+38,42,46,Yearly,No
+62,68,90,Monthly,Yes
+52,37,68,Yearly,No
+45,34,150,Monthly,No
+25,5,82,Yearly,No
+39,15,145,Two Year,Yes
+55,25,106,Yearly,No
+74,28,25,Yearly,No
+18,27,46,Yearly,No
+58,29,112,Yearly,No
+66,56,91,Two Year,No
+72,10,59,Monthly,No
+42,24,88,Yearly,No
+24,12,138,Monthly,Yes
+33,23,70,Two Year,No
+66,50,25,Yearly,No
+68,4,60,Monthly,No
+54,25,142,Monthly,Yes
+24,2,119,Monthly,Yes
+24,69,129,Yearly,Yes
+45,53,139,Monthly,Yes
+51,18,35,Monthly,No
+19,15,57,Two Year,No
+57,8,27,Yearly,No
+49,35,20,Monthly,Yes
+18,55,129,Monthly,Yes
+23,43,142,Two Year,No
+43,64,40,Yearly,No
+59,25,114,Yearly,No
+65,21,90,Monthly,No
+42,35,29,Monthly,No
+34,15,139,Monthly,No
+73,71,134,Yearly,No
+44,14,94,Monthly,No
+35,35,112,Monthly,Yes
+43,38,72,Yearly,Yes
+18,5,123,Two Year,No
+35,34,78,Yearly,No
+47,33,149,Monthly,Yes
+70,19,28,Monthly,No
+60,10,42,Monthly,No
+62,4,146,Monthly,Yes
+49,1,57,Monthly,Yes
+24,35,60,Monthly,Yes
+40,7,123,Yearly,No
+74,70,44,Two Year,Yes
+20,18,87,Two Year,No
+68,47,57,Monthly,No
+57,49,45,Monthly,No
+34,36,146,Monthly,No
+62,64,46,Monthly,Yes
+65,8,32,Monthly,Yes
+20,17,108,Monthly,No
+24,19,133,Yearly,Yes
+55,10,36,Monthly,Yes
+74,22,112,Two Year,No
+19,23,90,Monthly,Yes
+55,56,128,Monthly,Yes
+25,22,36,Monthly,No
+55,64,147,Monthly,No
+53,56,101,Monthly,No
+23,65,130,Two Year,No
+56,8,67,Monthly,Yes
+69,71,143,Monthly,No
+67,45,102,Yearly,No
+19,71,36,Monthly,Yes
+32,26,140,Yearly,No
+31,69,124,Monthly,Yes
+43,43,59,Yearly,Yes
+26,6,91,Monthly,Yes
+66,30,70,Monthly,Yes
+62,10,91,Yearly,No
+64,68,146,Two Year,No
+29,22,137,Monthly,No
+18,17,48,Yearly,No
+69,40,147,Monthly,Yes
+34,31,77,Monthly,Yes
+55,7,112,Monthly,No
+69,59,120,Yearly,Yes
+20,61,83,Monthly,Yes
+18,54,79,Yearly,No
+18,45,79,Monthly,No
+26,29,132,Two Year,No
+20,40,70,Yearly,No
+64,38,56,Monthly,No
+52,12,67,Monthly,Yes
+73,6,45,Monthly,Yes
+63,19,71,Two Year,No
+72,33,34,Monthly,Yes
+31,12,31,Monthly,Yes
+34,8,114,Monthly,Yes
+66,62,30,Yearly,No
+31,27,94,Monthly,No
+21,43,122,Monthly,Yes
+56,38,114,Two Year,No
+63,53,78,Monthly,No
+73,54,45,Yearly,No
+70,22,141,Monthly,Yes
+24,62,129,Monthly,No
+62,27,100,Two Year,No
+66,61,31,Yearly,No
+57,30,24,Yearly,No
+64,8,61,Monthly,No
+65,55,40,Monthly,No
+43,3,132,Monthly,Yes
+20,56,46,Monthly,Yes
+44,4,57,Monthly,No
+29,15,147,Monthly,Yes
+24,44,127,Monthly,No
+25,68,48,Monthly,Yes
+57,30,70,Monthly,No
+46,9,87,Monthly,Yes
+48,17,107,Two Year,Yes
+60,65,142,Yearly,No
+49,53,134,Monthly,Yes
+53,8,148,Yearly,No
+22,28,25,Yearly,No
+66,20,50,Monthly,No
+43,13,93,Monthly,No
+26,61,26,Monthly,No
+64,45,66,Monthly,Yes
+59,13,40,Yearly,No
+21,47,142,Two Year,No
+29,30,28,Monthly,No
+18,5,39,Yearly,No
+33,33,45,Monthly,Yes
+23,14,39,Yearly,No
+58,18,94,Yearly,No
+47,64,67,Monthly,No
+73,52,139,Monthly,Yes
+60,10,54,Yearly,No
+52,62,90,Two Year,No
+47,42,106,Monthly,Yes
+21,63,102,Monthly,Yes
+22,54,124,Monthly,No
+53,25,46,Yearly,No
+18,39,86,Yearly,Yes
+20,39,124,Yearly,No
+30,52,133,Yearly,No
+68,18,100,Two Year,No
+44,24,105,Yearly,No
+58,18,133,Monthly,No
+41,22,101,Yearly,No
+27,12,144,Monthly,Yes
+39,3,36,Monthly,Yes
+23,68,65,Two Year,No
+61,6,34,Yearly,No
+28,64,31,Two Year,No
+39,1,81,Monthly,Yes
+73,56,49,Monthly,Yes
+51,24,73,Monthly,Yes
+44,38,77,Monthly,Yes
+48,21,101,Monthly,No
+62,36,143,Monthly,No
+32,33,131,Monthly,Yes
+54,39,69,Two Year,No
+67,29,62,Monthly,No
+50,39,120,Monthly,Yes
+43,60,36,Yearly,No
+26,32,90,Monthly,Yes
+32,27,75,Two Year,No
+71,10,43,Yearly,No
+48,26,100,Monthly,Yes
+35,10,62,Yearly,No
+41,14,44,Yearly,No
+50,69,105,Yearly,No
+48,7,42,Yearly,No
+57,35,108,Yearly,No
+32,61,41,Yearly,No
+55,69,76,Monthly,Yes
+43,11,125,Yearly,Yes
+71,12,49,Two Year,No
+27,27,120,Yearly,No
+26,40,114,Yearly,No
+44,70,138,Monthly,Yes
+46,15,42,Yearly,No
+57,12,113,Two Year,No
+41,19,142,Monthly,Yes
+70,63,119,Monthly,Yes
+45,3,44,Monthly,Yes
+25,28,127,Monthly,No
+24,9,34,Yearly,No
+73,12,97,Monthly,No
+25,67,85,Monthly,No
+72,1,89,Yearly,No
+33,24,88,Yearly,No
+23,66,24,Yearly,No
+35,44,86,Yearly,No
+53,6,142,Yearly,Yes
+42,34,77,Yearly,Yes
+62,70,56,Yearly,No
+52,29,150,Monthly,No
+40,39,32,Yearly,No
+54,39,83,Monthly,No
+73,48,87,Monthly,Yes
+41,14,82,Monthly,No
+26,61,140,Two Year,No
+41,72,75,Yearly,No
+65,11,147,Monthly,Yes
+30,59,28,Yearly,No
+72,59,116,Monthly,No
+51,54,97,Yearly,No
+52,27,51,Yearly,No
+36,34,49,Yearly,No
+70,61,114,Yearly,No
+20,12,103,Monthly,No
+35,60,100,Monthly,Yes
+41,67,26,Two Year,No
+45,50,98,Yearly,No
+45,25,148,Monthly,Yes
+26,41,22,Monthly,No
+30,4,81,Monthly,Yes
+23,68,84,Monthly,No
+50,25,137,Monthly,No
+37,5,57,Monthly,No
+50,58,82,Two Year,No
+51,48,113,Monthly,Yes
+58,45,27,Monthly,No
+49,4,124,Monthly,No
+54,55,127,Monthly,No
+51,46,114,Yearly,No
+55,58,104,Monthly,No
+53,60,117,Yearly,No
+36,16,122,Yearly,No
+32,16,138,Monthly,Yes
+62,67,76,Yearly,No
+37,39,79,Two Year,No
+49,32,103,Monthly,Yes
+29,21,45,Monthly,No
+42,47,132,Two Year,No
+48,55,120,Two Year,Yes
+53,1,102,Monthly,No
+48,40,59,Yearly,No
+38,72,65,Monthly,No
+72,21,76,Yearly,No
+47,21,106,Monthly,No
